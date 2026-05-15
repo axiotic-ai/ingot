@@ -1,0 +1,11 @@
+# EC — element_txf embed + compression (H1+H2). SPEC §5.2 row EC.
+run_name: "byte_ec"
+embed:
+  kind: "element_txf"
+  window_size: 16
+  n_layers: 2
+  d_embed: 192
+compress:
+  enabled: true
+  kind: "xattn"
+  n_stages: 3

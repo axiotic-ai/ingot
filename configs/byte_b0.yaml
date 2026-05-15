@@ -1,0 +1,3 @@
+# B0 — baseline: per_byte embed, full_attn backbone, no compression.
+# SPEC §5.2 row B0; H0 reference run.
+run_name: "byte_b0"

@@ -1,0 +1,7 @@
+# E — element-window embed only (H1 alone). SPEC §5.2 row E.
+run_name: "byte_e"
+embed:
+  kind: "element_txf"
+  window_size: 16
+  n_layers: 2
+  d_embed: 192

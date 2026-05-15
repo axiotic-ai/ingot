@@ -1,0 +1,9 @@
+# EF — element_txf embed + fractal cell (H1+H3). SPEC §5.2 row EF.
+run_name: "byte_ef"
+embed:
+  kind: "element_txf"
+  window_size: 16
+  n_layers: 2
+  d_embed: 192
+backbone:
+  layer_op: "fractal_cell"

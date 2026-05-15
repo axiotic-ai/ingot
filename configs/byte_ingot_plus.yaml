@@ -1,0 +1,14 @@
+# Ingot+ — Ingot with the aux side-channel enabled (n_aux=128). SPEC §5.2 row Ingot+.
+run_name: "byte_ingot_plus"
+embed:
+  kind: "element_txf"
+  window_size: 16
+  n_layers: 2
+  d_embed: 192
+backbone:
+  layer_op: "fractal_cell"
+compress:
+  enabled: true
+  kind: "xattn"
+  n_stages: 3
+  n_aux: 128

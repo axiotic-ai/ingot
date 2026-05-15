@@ -1,0 +1,8 @@
+# CF — compression + fractal cell (H2+H3). SPEC §5.2 row CF.
+run_name: "byte_cf"
+backbone:
+  layer_op: "fractal_cell"
+compress:
+  enabled: true
+  kind: "xattn"
+  n_stages: 3

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# venvs
+.venv/
+
+# Experiment artefacts — heavy outputs ignored.
+experiments/runs/*/checkpoints/
+experiments/data_cache/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/

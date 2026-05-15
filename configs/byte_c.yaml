@@ -1,0 +1,6 @@
+# C — depth-wise compression only (H2 alone). SPEC §5.2 row C.
+run_name: "byte_c"
+compress:
+  enabled: true
+  kind: "xattn"
+  n_stages: 3

@@ -1,0 +1,4 @@
+# F — fractal cell only (H3 alone). SPEC §5.2 row F.
+run_name: "byte_f"
+backbone:
+  layer_op: "fractal_cell"

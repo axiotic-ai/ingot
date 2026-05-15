@@ -1,0 +1,13 @@
+# Ingot — full composition (E + C + F). SPEC §5.2 row Ingot, headline (H4).
+run_name: "byte_ingot"
+embed:
+  kind: "element_txf"
+  window_size: 16
+  n_layers: 2
+  d_embed: 192
+backbone:
+  layer_op: "fractal_cell"
+compress:
+  enabled: true
+  kind: "xattn"
+  n_stages: 3
